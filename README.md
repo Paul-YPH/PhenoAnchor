@@ -30,7 +30,7 @@ PhenoAnchor was benchmarked against seven methods spanning gene-set scoring, bul
 
 | Method | Category | Version | Repository / Reference |
 | --- | --- | --- | --- |
-| **LOG × a** / **RANK × a** | Gene scoring (baselines) | Baseline | [Foroutan et al., *BMC Bioinformatics* (2018)](https://doi.org/10.1186/s12859-018-2435-4) |
+| **LOG × a** / **RANK × a** | Gene scoring (baselines) | Baseline | Internal weighted-expression baselines |
 | **Scanpy `score_genes`** | Gene scoring | v1.11.5 | [scverse/scanpy](https://github.com/scverse/scanpy) · [Wolf et al., *Genome Biol.* (2018)](https://doi.org/10.1186/s13059-017-1382-0) |
 | **scDRS** | Gene scoring | v1.0.2 | [martinjzhang/scDRS](https://github.com/martinjzhang/scDRS) · [Zhang et al., *Nat. Genet.* (2022)](https://doi.org/10.1038/s41588-022-01167-z) |
 | **Scissor** | Bulk projection | Seurat v4.4.0 | [sunduanchen/Scissor](https://github.com/sunduanchen/Scissor) · [Sun et al., *Nat. Biotechnol.* (2022)](https://doi.org/10.1038/s41587-021-01091-3) |
